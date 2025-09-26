@@ -1,0 +1,26 @@
+Load Levels 1-Finale: 1-4
+Load WorldForTests: 0
+Simulate Level Completion: .
+Simulate Player Death: ,
+Restart Current Level: R
+Kill All Enemies: W
+Kill All Bosses: E
+Simulate Boss Missiles: M
+Simulate Player Missiles: N
+Simulate Chase: C
+Spawn Fuel Pickup: H
+Spawn Missile Pickup: P
+Test Commands: T
+Exit App: ENTER
+Simulate End of Game: BACKSPACE
+
+Test Commands:
+- enemy: Spawn normal enemy
+- flying: Spawn flying enemy
+- shooting: Spawn shooting enemy
+- player: Spawn player if not in the world
+- sft: Spawn Space Force Two boss
+- sfo: Spawn Space Force One boss
+- ar: Spawn AntarikshasyaRaakshasaah boss
+- damage: Deal damage to the player
+- refill: Refill the player's health

@@ -1,0 +1,15 @@
+Introduction:
+- Introduce yourself and explain the nature of the project.
+- Explain what the contents of the video are.
+- What is the goal of the game? The goal is to shoot and destroy enemy ships, avoid incoming attacks and capture/use collectibles!
+- Start with level 1 and walkthrough basic movements and gameplay; this entails explaining key controls, player movement, boundaries/restriction of movement, explanation of enemy dynamics, maybe even a few tips/tricks.
+
+Interesting Features:
+- Main Menu -> Help page which incorporates HTML, audio controls, testing mode and level selection.
+- Enemy AI -> Movement at an axis and still continues such movement even when attacked, continuous firing of shooting enemies,etc.
+- Boss AI -> Homing missiles, boss chases, pathfinding back to axis, health-based events.
+- Level Events -> After wiping normal enemies, the boss spawns
+- UI -> Uses UserView to render dynamic healthbars, collectible indicators and timed banners
+- Collectibles -> Rare pickups that randomly spawn during the level, and if collected, a UI indicator will popup letting the player know that they can use it. Each collectible can only be used once per level, and once spawned into the world, the player has 2 seconds to collect them before they disappear.
+- Design -> Each level has its own backdrop and a good mix of enemies spawned at different locations.
+- Sound -> Dedicated AudioService class which handles the playback of background music. Depending on where you are in the game, different music plays. The menu and each of the levels have a different soundtrack.
